@@ -1,0 +1,36 @@
+$uni-color-primary: #d56629;
+$uni-text-color: #1f1c19;
+$uni-text-color-grey: #7d6d5f;
+$uni-bg-color: #f6f3ee;
+$uni-border-color: #eee4d9;
+$uni-color-success: #3eb575;
+$uni-color-warning: #ffb366;
+$uni-color-error: #d64545;
+
+:root {
+  --kb-color-brand: #{$uni-color-primary};
+  --kb-color-brand-strong: #b6521c;
+  --kb-color-brand-soft: #fff4ed;
+  --kb-color-text: #{$uni-text-color};
+  --kb-color-subtext: #{$uni-text-color-grey};
+  --kb-color-page-bg: #{$uni-bg-color};
+  --kb-color-surface: #ffffff;
+  --kb-color-surface-alt: #fbf7f2;
+  --kb-color-border: #{$uni-border-color};
+  --kb-color-success: #{$uni-color-success};
+  --kb-color-success-soft: #e9f7ef;
+  --kb-color-warning: #{$uni-color-warning};
+  --kb-color-warning-soft: #fff7db;
+  --kb-color-error: #{$uni-color-error};
+  --kb-color-error-soft: #ffe9e7;
+  --kb-color-overlay: rgba(0, 0, 0, 0.35);
+  --kb-shadow-card: 0 12rpx 36rpx rgba(50, 35, 18, 0.06);
+  --kb-shadow-float: 0 16rpx 36rpx rgba(213, 102, 41, 0.28);
+  --kb-radius-sm: 18rpx;
+  --kb-radius-md: 22rpx;
+  --kb-radius-lg: 28rpx;
+  --kb-radius-xl: 32rpx;
+  --kb-radius-pill: 999rpx;
+  --kb-space-page: 24rpx;
+  --kb-space-card: 28rpx;
+}

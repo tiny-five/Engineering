@@ -1,0 +1,22 @@
+{
+  "name": "kid-basketball",
+  "appid": "__UNI__KID_BASKETBALL",
+  "description": "儿童篮球训练小程序",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "mp-weixin": {
+    "appid": "",
+    "compileType": "miniprogram",
+    "packOptions": {
+      "ignore": []
+    },
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": false,
+      "minified": false,
+      "newFeature": true,
+      "bigPackageSizeSupport": true
+    }
+  }
+}

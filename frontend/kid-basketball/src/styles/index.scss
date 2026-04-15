@@ -1,0 +1,151 @@
+@use '../../uni.scss' as *;
+
+:root {
+  color-scheme: light;
+}
+
+page,
+body {
+  background: var(--kb-color-page-bg);
+  color: var(--kb-color-text);
+}
+
+.kb-card {
+  background: var(--kb-color-surface);
+  border-radius: var(--kb-radius-lg);
+  box-shadow: var(--kb-shadow-card);
+}
+
+.kb-card--soft {
+  background: var(--kb-color-surface-alt);
+}
+
+.kb-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--kb-color-text);
+}
+
+.kb-title--lg {
+  font-size: 40rpx;
+}
+
+.kb-subtitle {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  line-height: 1.6;
+  color: var(--kb-color-subtext);
+}
+
+.kb-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8rpx 18rpx;
+  border-radius: var(--kb-radius-pill);
+  font-size: 22rpx;
+  line-height: 1.2;
+  color: var(--kb-color-subtext);
+  background: #f5efe8;
+}
+
+.kb-tag--brand {
+  color: var(--kb-color-brand);
+  background: var(--kb-color-brand-soft);
+}
+
+.kb-tag--success {
+  color: var(--kb-color-success);
+  background: var(--kb-color-success-soft);
+}
+
+.kb-tag--warning {
+  color: #d48a00;
+  background: var(--kb-color-warning-soft);
+}
+
+.kb-tag--error {
+  color: var(--kb-color-error);
+  background: var(--kb-color-error-soft);
+}
+
+.kb-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 88rpx;
+  padding: 0 28rpx;
+  border: 0;
+  border-radius: var(--kb-radius-sm);
+  font-size: 28rpx;
+  font-weight: 600;
+  line-height: 1.2;
+  box-sizing: border-box;
+}
+
+.kb-btn::after {
+  border: 0;
+}
+
+.kb-btn--primary {
+  color: #fff;
+  background: linear-gradient(135deg, var(--kb-color-brand), #ef8c49);
+}
+
+.kb-btn--secondary {
+  color: var(--kb-color-brand);
+  background: var(--kb-color-brand-soft);
+}
+
+.kb-btn--ghost {
+  color: var(--kb-color-text);
+  background: #f5efe8;
+}
+
+.kb-btn--dark {
+  color: #fff;
+  background: var(--kb-color-text);
+}
+
+.kb-btn--danger {
+  color: var(--kb-color-error);
+  background: var(--kb-color-error-soft);
+}
+
+.kb-mask {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  background: var(--kb-color-overlay);
+  z-index: 30;
+}
+
+.kb-mask--center {
+  align-items: center;
+  justify-content: center;
+  padding: 24rpx;
+}
+
+.kb-sheet,
+.kb-dialog {
+  background: var(--kb-color-surface);
+  box-shadow: var(--kb-shadow-card);
+}
+
+.kb-sheet {
+  width: 100%;
+  padding: var(--kb-space-card);
+  border-radius: var(--kb-radius-xl) var(--kb-radius-xl) 0 0;
+}
+
+.kb-dialog {
+  width: 100%;
+  max-width: 680rpx;
+  padding: var(--kb-space-card);
+  border-radius: var(--kb-radius-xl);
+}

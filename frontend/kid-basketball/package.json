@@ -1,0 +1,30 @@
+{
+  "name": "kid-basketball-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev:h5",
+    "dev:h5": "uni",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build": "npm run build:h5",
+    "build:h5": "uni build",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "verify:mp-weixin-config": "node scripts/verify-mp-weixin-config.mjs"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "npm:@dcloudio/uni-app@vue3",
+    "@dcloudio/uni-mp-weixin": "npm:@dcloudio/uni-mp-weixin@vue3",
+    "pinia": "^2.1.7",
+    "vue": "3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.28",
+    "@dcloudio/vite-plugin-uni": "npm:@dcloudio/vite-plugin-uni@vue3",
+    "@vitejs/plugin-vue": "5.2.4",
+    "@vue/compiler-sfc": "3.4.21",
+    "@vue/server-renderer": "3.4.21",
+    "@vue/shared": "3.4.21",
+    "sass": "1.93.2",
+    "vite": "5.2.8"
+  }
+}
